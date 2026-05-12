@@ -1,0 +1,27 @@
+{
+    "columns": [
+        {
+            "label": "Otmetka",
+            "name": "Отметка",
+            "type": "int"
+        },
+        {
+            "label": "Material",
+            "name": "Материал",
+            "type": "string"
+        }
+    ],
+    "id_column": {
+        "label": "Shurf",
+        "name": "Шурф",
+        "type": "string",
+        "values": [
+            "Шурф 1",
+            "Шурф 2",
+            "Шурф 3",
+            "Шурф 4",
+            "Ш.5",
+            "Ш.6"
+        ]
+    }
+}
